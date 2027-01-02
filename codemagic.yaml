@@ -6,6 +6,8 @@ workflows:
     environment:
       xcode: 16.4
       java: 17
+      vars:
+        AMETHYST_IPA_URL: ""   # dan link tai truc tiep file IPA vao day
     scripts:
       - name: Unzip
         script: |
@@ -18,7 +20,7 @@ workflows:
         script: |
           #!/bin/bash
           set -eo pipefail
-          curl -sSLo gradle.zip https://services.gradle.org/distributions/gradle-8.14-bin.zip
+          curl -fsSLo gradle.zip https://services.gradle.org/distributions/gradle-8.14-bin.zip
           unzip -qo gradle.zip
           ./gradle-8.14/bin/gradle :composeApp:linkReleaseFrameworkIosArm64 :composeApp:iosArm64AggregateResources -Dorg.gradle.jvmargs=-Xmx4g --stacktrace 2>&1 | tee build.log
       - name: Make IPA
@@ -26,7 +28,7 @@ workflows:
           #!/bin/bash
           set -eo pipefail
           APP=Payload/Lumen.app
-          mkdir -p $APP/compose-resources
+          mkdir -p $APP/compose-resources $APP/jre
           cat > App.swift <<'EOF'
           import SwiftUI
           import Lumen
@@ -38,7 +40,7 @@ workflows:
               var body: some Scene { WindowGroup { Root().ignoresSafeArea() } }
           }
           EOF
-          xcrun -sdk iphoneos swiftc -parse-as-library -module-name LumenShell -target arm64-apple-ios15.0 \
+          xcrun -sdk iphoneos swiftc -parse-as-library -target arm64-apple-ios15.0 \
             -F composeApp/build/bin/iosArm64/releaseFramework -framework Lumen -lc++ \
             App.swift -o $APP/Lumen 2>&1 | tee -a build.log
           RES=$(find composeApp/build -type d -name composeResources -path '*aggregated*iosArm64*' | head -1)
@@ -53,39 +55,31 @@ workflows:
           plutil -insert UIDeviceFamily -json '[1,2]' $P
           plutil -insert UIRequiresFullScreen -bool YES $P
           plutil -insert UISupportedInterfaceOrientations -json '["UIInterfaceOrientationLandscapeRight"]' $P
-          zip -qr Lumen.ipa Payload
-      - name: Zip the IPA
-        script: zip -q Lumen-ipa.zip Lumen.ipa
+
+          # Java 25
+          curl -fL -o jre25.zip https://assets.angelauramc.dev/openjdk/ios-arm64/jre25-ios-aarch64.zip
+          unzip -qo jre25.zip -d $APP/jre
+          for t in $APP/jre/*.tar.xz; do [ -f "$t" ] && tar -xJf "$t" -C $APP/jre && rm "$t"; done
+
+          # LWJGL + renderer (chi chay khi da dan link)
+          if [ -n "$AMETHYST_IPA_URL" ]; then
+            curl -fL -o am.ipa "$AMETHYST_IPA_URL"
+            unzip -qo am.ipa -d am
+            SRC=$(find am/Payload -maxdepth 1 -name '*.app' | head -1)
+            for d in java_runtimes Frameworks libs libs_caciocavallo libs_caciocavallo17; do
+              if [ -d "$SRC/$d" ]; then cp -R "$SRC/$d" $APP/; fi
+            done
+            ls "$SRC" | tee -a build.log
+          fi
+          find $APP -name '*lwjgl*' -o -name libjli.dylib | tee -a build.log
+          zip -qry Lumen.ipa Payload
+      - name: Lay cau noi Amethyst
+        script: |
+          git clone --depth 1 https://github.com/AngelAuraMC/Amethyst-iOS am-src
+          cd am-src
+          { git ls-files | grep -iE 'glfw|bridge|surfaceview|egl|license' || true; git grep -lE 'GLFW|CallbackBridge' -- '*.m' '*.c' '*.h' '*.java' || true; } | sort -u > ../bridge.txt
+          zip -q ../amethyst-bridge.zip -@ < ../bridge.txt
     artifacts:
       - Lumen.ipa
-      - Lumen-ipa.zip
       - build.log
-
-  lwjgl-ios:
-    name: LWJGL for iOS
-    instance_type: mac_mini_m2
-    max_build_duration: 90
-    environment:
-      xcode: 16.4
-      java: 17
-    scripts:
-      - name: Install tools
-        script: brew install ant wget autoconf automake libtool
-      - name: Get LWJGL (iOS branch)
-        script: git clone --depth 1 -b wip/rebase_3.3.3 https://github.com/PojavLauncherTeam/lwjgl3.git
-      - name: Build
-        script: |
-          #!/bin/bash
-          set -eo pipefail
-          cd lwjgl3
-          # Let Ant download its dependencies and FreeType.
-          sed -i '' 's/^export LWJGL_BUILD_OFFLINE=1/export LWJGL_BUILD_OFFLINE=0/' ci_build_ios.bash
-          # The prebuilt shaderc artifact comes from an archived repo and has likely expired.
-          sed -i '' '/shaderc/d' ci_build_ios.bash
-          bash ci_build_ios.bash 2>&1 | tee ../lwjgl-build.log
-          ls -l bin/out
-          vtool -show-build bin/out/liblwjgl.dylib
-    artifacts:
-      - lwjgl3/bin/out/*.dylib
-      - lwjgl3/bin/RELEASE/**/*.jar
-      - lwjgl-build.log
+      - amethyst-bridge.zip

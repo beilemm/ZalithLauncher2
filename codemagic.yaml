@@ -54,8 +54,11 @@ workflows:
           plutil -insert UIRequiresFullScreen -bool YES $P
           plutil -insert UISupportedInterfaceOrientations -json '["UIInterfaceOrientationLandscapeRight"]' $P
           zip -qr Lumen.ipa Payload
+      - name: Zip the IPA
+        script: zip -q Lumen-ipa.zip Lumen.ipa
     artifacts:
       - Lumen.ipa
+      - Lumen-ipa.zip
       - build.log
 
   lwjgl-ios:

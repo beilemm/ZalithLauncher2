@@ -1,0 +1,861 @@
+CardGrid/src/main/kotlin/com/movtery/cardgrid/engine/GridEngine.kt: needs CardGrid/src/main/kotlin/com/movtery/cardgrid/model/CardLimits.kt
+CardGrid/src/main/kotlin/com/movtery/cardgrid/model/CardLimits.kt: com.movtery.cardgrid.model.CardLimits.Companion.DEFAULT
+CardGrid/src/main/kotlin/com/movtery/cardgrid/model/CardType.kt: needs CardGrid/src/main/kotlin/com/movtery/cardgrid/model/CardLimits.kt
+CardGrid/src/main/kotlin/com/movtery/cardgrid/state/CardGridState.kt: java.util.UUID
+CardGrid/src/main/kotlin/com/movtery/cardgrid/ui/CardGrid.kt: android.annotation.SuppressLint
+CardGrid/src/main/kotlin/com/movtery/cardgrid/ui/CardGridAutoScroll.kt: needs CardGrid/src/main/kotlin/com/movtery/cardgrid/ui/CardGrid.kt
+ColorPicker/src/main/kotlin/com/movtery/colorpicker/Controller.kt: android.graphics.Color
+ColorPicker/src/main/kotlin/com/movtery/colorpicker/components/AlphaPicker.kt: needs ColorPicker/src/main/kotlin/com/movtery/colorpicker/Controller.kt
+ColorPicker/src/main/kotlin/com/movtery/colorpicker/components/ColorPicker.kt: needs ColorPicker/src/main/kotlin/com/movtery/colorpicker/Controller.kt
+ColorPicker/src/main/kotlin/com/movtery/colorpicker/components/HuePicker.kt: needs ColorPicker/src/main/kotlin/com/movtery/colorpicker/Controller.kt
+Guide/src/main/kotlin/com/movtery/guide/GuideEventArbiter.kt: needs Guide/src/main/kotlin/com/movtery/guide/GuideRegistry.kt
+Guide/src/main/kotlin/com/movtery/guide/GuideHost.kt: androidx.activity.compose.BackHandler
+Guide/src/main/kotlin/com/movtery/guide/GuideLazyList.kt: needs Guide/src/main/kotlin/com/movtery/guide/GuideRegistry.kt
+Guide/src/main/kotlin/com/movtery/guide/GuideOverlay.kt: needs Guide/src/main/kotlin/com/movtery/guide/GuideShareSiblings.kt
+Guide/src/main/kotlin/com/movtery/guide/GuideRegistry.kt: needs Guide/src/main/kotlin/com/movtery/guide/GuideHost.kt
+Guide/src/main/kotlin/com/movtery/guide/GuideShareSiblings.kt: android.annotation.SuppressLint
+LayerController/src/main/java/com/movtery/layer_controller/ControlEditor.kt: androidx.lifecycle.compose.collectAsStateWithLifecycle
+LayerController/src/main/java/com/movtery/layer_controller/Layout.kt: androidx.lifecycle.compose.collectAsStateWithLifecycle
+LayerController/src/main/java/com/movtery/layer_controller/Version.kt: needs LayerController/src/main/java/com/movtery/layer_controller/layout/ControlLayout.kt
+LayerController/src/main/java/com/movtery/layer_controller/data/ButtonPosition.kt: com.movtery.layer_controller.utils.checkInRange
+LayerController/src/main/java/com/movtery/layer_controller/data/ButtonShape.kt: com.movtery.layer_controller.utils.checkInRange
+LayerController/src/main/java/com/movtery/layer_controller/data/ButtonSize.kt: com.movtery.layer_controller.data.ButtonSize.Reference
+LayerController/src/main/java/com/movtery/layer_controller/data/ButtonStyle.kt: com.movtery.layer_controller.data.ButtonStyle.StyleConfig
+LayerController/src/main/java/com/movtery/layer_controller/data/JoystickData.kt: com.movtery.inputmap.keycodes.ControlEventKeycode.GLFW_KEY_A
+LayerController/src/main/java/com/movtery/layer_controller/data/JoystickDirection.kt: kotlinx.serialization.SerialName
+LayerController/src/main/java/com/movtery/layer_controller/data/JoystickStyle.kt: com.movtery.layer_controller.utils.checkInRange
+LayerController/src/main/java/com/movtery/layer_controller/data/JoystickTriggerMode.kt: kotlinx.serialization.SerialName
+LayerController/src/main/java/com/movtery/layer_controller/data/NormalData.kt: kotlinx.serialization.SerialName
+LayerController/src/main/java/com/movtery/layer_controller/data/TextData.kt: kotlinx.serialization.SerialName
+LayerController/src/main/java/com/movtery/layer_controller/data/VisibilityType.kt: kotlinx.serialization.SerialName
+LayerController/src/main/java/com/movtery/layer_controller/data/Widget.kt: needs LayerController/src/main/java/com/movtery/layer_controller/utils/Utils.kt
+LayerController/src/main/java/com/movtery/layer_controller/data/lang/LocalizedString.kt: kotlinx.serialization.SerialName
+LayerController/src/main/java/com/movtery/layer_controller/data/lang/TranslatableString.kt: kotlinx.serialization.SerialName
+LayerController/src/main/java/com/movtery/layer_controller/data/legacy/LegacyControlLayout.kt: kotlinx.serialization.SerialName
+LayerController/src/main/java/com/movtery/layer_controller/event/ClickEvent.kt: kotlinx.serialization.SerialName
+LayerController/src/main/java/com/movtery/layer_controller/event/EventHandler.kt: needs LayerController/src/main/java/com/movtery/layer_controller/event/ClickEvent.kt
+LayerController/src/main/java/com/movtery/layer_controller/layout/Buttons.kt: needs LayerController/src/main/java/com/movtery/layer_controller/utils/Buttons.kt
+LayerController/src/main/java/com/movtery/layer_controller/layout/ControlLayer.kt: kotlinx.serialization.SerialName
+LayerController/src/main/java/com/movtery/layer_controller/layout/ControlLayout.kt: com.movtery.layer_controller.layout.ControlLayout.Info
+LayerController/src/main/java/com/movtery/layer_controller/layout/JoystickWidget.kt: com.movtery.layer_controller.observable.ObservableJoystickData.Companion.calculateDirection
+LayerController/src/main/java/com/movtery/layer_controller/observable/ObservableButtonStyle.kt: needs LayerController/src/main/java/com/movtery/layer_controller/data/ButtonStyle.kt
+LayerController/src/main/java/com/movtery/layer_controller/observable/ObservableClickEventsProvider.kt: needs LayerController/src/main/java/com/movtery/layer_controller/data/JoystickDirection.kt
+LayerController/src/main/java/com/movtery/layer_controller/observable/ObservableControlInfo.kt: needs LayerController/src/main/java/com/movtery/layer_controller/observable/ObservableTranslatableString.kt
+LayerController/src/main/java/com/movtery/layer_controller/observable/ObservableControlLayer.kt: needs LayerController/src/main/java/com/movtery/layer_controller/layout/ControlLayer.kt
+LayerController/src/main/java/com/movtery/layer_controller/observable/ObservableControlLayout.kt: needs LayerController/src/main/java/com/movtery/layer_controller/layout/ControlLayer.kt
+LayerController/src/main/java/com/movtery/layer_controller/observable/ObservableJoystickData.kt: android.graphics.Rect
+LayerController/src/main/java/com/movtery/layer_controller/observable/ObservableJoystickStyle.kt: needs LayerController/src/main/java/com/movtery/layer_controller/data/NormalData.kt
+LayerController/src/main/java/com/movtery/layer_controller/observable/ObservableJoystickStyleConfig.kt: needs LayerController/src/main/java/com/movtery/layer_controller/data/JoystickStyle.kt
+LayerController/src/main/java/com/movtery/layer_controller/observable/ObservableLocalizedString.kt: java.util.Locale
+LayerController/src/main/java/com/movtery/layer_controller/observable/ObservableNormalData.kt: needs LayerController/src/main/java/com/movtery/layer_controller/data/NormalData.kt
+LayerController/src/main/java/com/movtery/layer_controller/observable/ObservableStyleConfig.kt: needs LayerController/src/main/java/com/movtery/layer_controller/data/ButtonStyle.kt
+LayerController/src/main/java/com/movtery/layer_controller/observable/ObservableTextData.kt: needs LayerController/src/main/java/com/movtery/layer_controller/data/NormalData.kt
+LayerController/src/main/java/com/movtery/layer_controller/observable/ObservableTranslatableString.kt: java.util.Locale
+LayerController/src/main/java/com/movtery/layer_controller/observable/ObservableWidget.kt: needs LayerController/src/main/java/com/movtery/layer_controller/data/ButtonPosition.kt
+LayerController/src/main/java/com/movtery/layer_controller/observable/PointerEventBus.kt: needs LayerController/src/main/java/com/movtery/layer_controller/observable/ObservableWidget.kt
+LayerController/src/main/java/com/movtery/layer_controller/observable/TouchProcessor.kt: needs LayerController/src/main/java/com/movtery/layer_controller/event/EventHandler.kt
+LayerController/src/main/java/com/movtery/layer_controller/utils/Buttons.kt: androidx.annotation.FloatRange
+LayerController/src/main/java/com/movtery/layer_controller/utils/JsonAdapters.kt: kotlinx.serialization.KSerializer
+LayerController/src/main/java/com/movtery/layer_controller/utils/StyleFiles.kt: java.io.File
+LayerController/src/main/java/com/movtery/layer_controller/utils/Utils.kt: kotlinx.serialization.json.Json
+PetLib/src/main/java/com/movtery/petlib/AndroidImageDecoder.kt: android.graphics.Bitmap
+PetLib/src/main/java/com/movtery/petlib/PetController.kt: android.graphics.Bitmap
+PetLib/src/main/java/com/movtery/petlib/PetGazeRouter.kt: android.view.InputDevice
+PetLib/src/main/java/com/movtery/petlib/PetGlContext.kt: android.opengl.EGL14
+PetLib/src/main/java/com/movtery/petlib/PetGlRenderer.kt: android.opengl.GLES30
+PetLib/src/main/java/com/movtery/petlib/PetNameTagBitmap.kt: android.graphics.Bitmap
+PetLib/src/main/java/com/movtery/petlib/PetPreview.kt: android.graphics.SurfaceTexture
+PetLib/src/main/java/com/movtery/petlib/PetSceneController.kt: android.graphics.Bitmap
+PetLib/src/main/java/com/movtery/petlib/PetScenePreview.kt: android.graphics.SurfaceTexture
+PetLib/src/main/java/com/movtery/petlib/PetStillRenderer.kt: android.graphics.Bitmap
+PetLib/src/main/java/com/movtery/petlib/engine/Clips.kt: System.nanoTime
+PetLib/src/main/java/com/movtery/petlib/engine/EngineScene.kt: needs PetLib/src/main/java/com/movtery/petlib/engine/Frame.kt
+PetLib/src/main/java/com/movtery/petlib/engine/Frame.kt: java.io.File
+PetLib/src/main/java/com/movtery/petlib/engine/GltfParser.kt: com.google.gson.JsonArray
+PetLib/src/main/java/com/movtery/petlib/engine/ImageDecode.kt: needs PetLib/src/main/java/com/movtery/petlib/engine/PetModel.kt
+PetLib/src/main/java/com/movtery/petlib/engine/ModelData.kt: needs PetLib/src/main/java/com/movtery/petlib/engine/GltfParser.kt
+PetLib/src/main/java/com/movtery/petlib/engine/NameTag.kt: needs PetLib/src/main/java/com/movtery/petlib/engine/Skeleton.kt
+PetLib/src/main/java/com/movtery/petlib/engine/PetModel.kt: needs PetLib/src/main/java/com/movtery/petlib/engine/Frame.kt
+PetLib/src/main/java/com/movtery/petlib/engine/Raster.kt: needs PetLib/src/main/java/com/movtery/petlib/engine/Skeleton.kt
+PetLib/src/main/java/com/movtery/petlib/engine/Skeleton.kt: System.arraycopy
+PetLib/src/main/java/com/movtery/petlib/engine/SkinTexture.kt: needs PetLib/src/main/java/com/movtery/petlib/engine/ImageDecode.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/Internal.kt: io.ktor.client.request.
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ZLApplication.kt: android.app.Application
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/bridge/FliteTts.kt: android.os.Bundle
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/bridge/ZLBridgeStates.kt: android.view.PointerIcon
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/bridge/ZLNativeInvoker.kt: android.app.Activity
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/components/AssetManifest.kt: kotlinx.serialization.Serializable
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/components/UnpackComponentsTask.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/components/UnpackSingleTask.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/components/jre/JnaNativeDownloader.kt: com.movtery.zalithlauncher.game.versioninfo.models.GameManifest
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/components/jre/JnaNatives.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/components/jre/UnpackJnaTask.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/components/jre/UnpackJreTask.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/context/Contexts.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/context/CopyLabels.kt: com.movtery.zalithlauncher.BuildKeys
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/contract/MediaPickerContract.kt: android.app.Activity
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/contract/MimeTypes.kt: android.webkit.MimeTypeMap
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/coroutine/RegisteredTaskFlow.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/coroutine/TaskSystem.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/coroutine/Task.kt: java.util.UUID
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/coroutine/TaskFlowExecutor.kt: com.movtery.zalithlauncher.coroutine.TaskFlowExecutor.TaskPhase
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/coroutine/TaskFlowInfo.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/coroutine/TaskLogOutput.kt: androidx.annotation.Keep
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/coroutine/TaskSystem.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/coroutine/TextInputRequest.kt: System.awaitTextInput
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/coroutine/TitledTask.kt: androidx.annotation.DrawableRes
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/crashlogs/AbstractAPI.kt: io.ktor.client.request.forms.FormDataContent
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/crashlogs/MCLogsResponse.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/crashlogs/platform/MCLogsAPI.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/crashlogs/AbstractAPI.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/crashlogs/platform/MirroredAPI.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/crashlogs/AbstractAPI.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/database/AppDatabase.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/database/Converters.kt: androidx.room.TypeConverter
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/FileManagerLauncher.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/config/FmConfig.kt: com.tencent.mmkv.MMKV
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/events/FileManagerEvent.kt: android.os.Bundle
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/events/FileManagerEventBus.kt: android.os.Messenger
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/events/FileManagerEventRegistrar.kt: android.content.ComponentName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/events/FileManagerEventService.kt: android.app.Service
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/logic/AccessScope.kt: java.nio.file.Files
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/logic/FileManagerLogic.kt: java.nio.file.Files
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/logic/FilenameValidator.kt: com.movtery.zalithlauncher.utils.file.InvalidFilenameException
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/logic/TempWorkspace.kt: java.nio.file.Files
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/logic/compress/CompressSpec.kt: java.nio.file.Path
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/logic/compress/Compressor.kt: net.lingala.zip4j.ZipFile
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/logic/compress/SolidSevenZWriter.kt: org.tukaani.xz.ArrayCache
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/logic/entry/FmEntry.kt: java.nio.file.Files
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/logic/extract/Extractor.kt: net.lingala.zip4j.ZipFile
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/logic/ops/ByteRateTracker.kt: System.nanoTime
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/logic/ops/DirectoryScanner.kt: java.nio.file.Files
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/logic/ops/FileOps.kt: java.io.IOException
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/logic/ops/FilePermissions.kt: java.nio.file.Files
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/logic/ops/PasteSpec.kt: java.nio.file.Path
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/logic/ops/RenameCreateOps.kt: java.io.IOException
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/logic/trash/TrashItem.kt: org.json.JSONObject
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/logic/trash/TrashManager.kt: java.io.IOException
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/os/FmLog.kt: android.util.Log
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/ui/FileManagerActivity.kt: android.app.ActivityManager
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/ui/FileManagerRootScreen.kt: androidx.activity.compose.PredictiveBackHandler
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/ui/FmEditorScreen.kt: android.content.res.Configuration
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/ui/FmMainPage.kt: android.content.Intent
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/ui/FmNavigation.kt: androidx.navigation3.runtime.NavBackStack
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/ui/FmTrashScreen.kt: android.content.res.Configuration
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/ui/components/FmAppBar.kt: android.content.res.Configuration
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/ui/components/FmDialogs.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/_Scroll.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/ui/components/FmEntryItem.kt: androidx.annotation.DrawableRes
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/ui/components/FmFilenameValidation.kt: com.movtery.zalithlauncher.utils.file.InvalidFilenameException
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/ui/components/FmIcons.kt: androidx.annotation.DrawableRes
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/ui/dialogs/FmBulkConflictDialogs.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/ui/components/FmDialogs.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/ui/dialogs/FmCompressDialog.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/_Scroll.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/ui/dialogs/FmCoreDialogs.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/viewmodel/FileManagerUiState.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/ui/dialogs/FmExtractDialog.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/ui/components/FmDialogs.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/ui/dialogs/FmProgressDialog.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/file/FileUtils.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/ui/dialogs/FmSearchDialog.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/viewmodel/FileManagerUiState.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/ui/dialogs/FmTrashPropertyDialog.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/viewmodel/FileManagerUiState.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/viewmodel/FileManagerUiState.kt: java.nio.file.Path
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/viewmodel/FileManagerViewModel.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/viewmodel/FmClipboard.kt: java.nio.file.Path
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/viewmodel/NavHistory.kt: java.nio.file.Path
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/viewmodel/SortConfig.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/logic/entry/FmEntry.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/viewmodel/controllers/BrowseController.kt: com.movtery.zalithlauncher.filemanager.viewmodel.FmStateStore
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/viewmodel/controllers/CompressController.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/viewmodel/controllers/DirectoryScanController.kt: com.movtery.zalithlauncher.filemanager.viewmodel.FmStateStore
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/viewmodel/controllers/EditorController.kt: com.movtery.zalithlauncher.filemanager.viewmodel.FmStateStore
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/viewmodel/controllers/EntryController.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/viewmodel/controllers/ExtractController.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/viewmodel/controllers/ImportController.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/viewmodel/controllers/OutputTarget.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/viewmodel/controllers/PasteController.kt: com.movtery.zalithlauncher.filemanager.viewmodel.FmStateStore
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/viewmodel/controllers/SearchController.kt: com.movtery.zalithlauncher.filemanager.viewmodel.FmStateStore
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/viewmodel/controllers/SelectionController.kt: com.movtery.zalithlauncher.filemanager.viewmodel.FmStateStore
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/filemanager/viewmodel/controllers/TrashController.kt: com.movtery.zalithlauncher.filemanager.viewmodel.FmStateStore
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/Account.kt: android.os.Parcelable
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/AccountDao.kt: androidx.room.Dao
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/AccountType.kt: android.os.Parcelable
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/AccountUtils.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/AccountsManager.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/LoginErrorParser.kt: io.ktor.client.plugins.ResponseException
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/LoginErrorText.kt: io.ktor.client.plugins.HttpRequestTimeoutException
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/auth_server/AuthServerApi.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/auth_server/AuthServerHelper.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/auth_server/data/AuthServer.kt: androidx.room.Entity
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/auth_server/data/AuthServerDao.kt: androidx.room.Dao
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/auth_server/models/AuthRequest.kt: com.google.gson.annotations.SerializedName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/auth_server/models/AuthResult.kt: com.google.gson.annotations.SerializedName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/auth_server/models/Refresh.kt: com.google.gson.annotations.SerializedName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/microsoft/MicrosoftAuthenticator.kt: com.movtery.zalithlauncher.BuildKeys
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/microsoft/models/DeviceCodeResponse.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/microsoft/models/MicrosoftXboxAuthModels.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/microsoft/models/MinecraftAuthResponse.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/microsoft/models/TokenResponse.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/offline/LoadedSkin.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/offline/OfflineYggdrasilServer.kt: com.movtery.zalithlauncher.BuildKeys
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/wardrobe/cape/AccountCapeModels.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/wardrobe/cape/AccountCapeStorage.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/wardrobe/cape/AccountCapeStore.kt: com.movtery.zalithlauncher.game.account.yggdrasil.isUsing
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/wardrobe/cape/CapePngValidator.kt: android.graphics.BitmapFactory
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/wardrobe/cape/_Capes.kt: androidx.annotation.StringRes
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/wardrobe/shared/WardrobeStoragePrimitives.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/wardrobe/skin/AccountSkinModels.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/wardrobe/skin/AccountSkinStorage.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/wardrobe/skin/AccountSkinStore.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/wardrobe/skin/DefaultSkins.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/wardrobe/skin/SkinModelType.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/wardrobe/skin/LocalSkinUtils.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/wardrobe/skin/SkinModelType.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/wardrobe/skin/SkinFileDownloader.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/wardrobe/skin/WardrobeDownloader.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/wardrobe/skin/SkinModelType.kt: android.os.Parcelable
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/wardrobe/skin/SkinPngValidator.kt: android.graphics.Bitmap
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/wardrobe/skin/WardrobeDownloader.kt: com.google.gson.JsonObject
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/wardrobe/skin/WardrobeModels.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/wardrobe/skin/_ArmModels.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/wardrobe/skin/SkinModelType.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/wardrobe/sync/WardrobeSyncCoordinator.kt: com.movtery.zalithlauncher.game.account.yggdrasil.findUsing
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/yggdrasil/PlayerProfile.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/yggdrasil/YggdrasilApi.kt: io.ktor.client.plugins.ResponseException
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/mirror/BMCLAPI.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/LauncherSettings.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/mirror/SourceType.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/mirror/BMCLAPI.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/mirror/_SourceUtils.kt: kotlinx.io.IOException
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/fabriclike/FabricLikeVersions.kt: io.ktor.client.request.get
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/fabriclike/fabric/FabricAPIVersions.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/modlike/ModVersions.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/fabriclike/fabric/FabricVersion.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/fabriclike/fabric/FabricVersions.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/fabriclike/fabric/FabricVersions.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/fabriclike/models/FabricLikeLoader.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/fabriclike/legacyfabric/LegacyFabricAPIVersions.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/modlike/ModVersions.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/fabriclike/legacyfabric/LegacyFabricVersion.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/fabriclike/legacyfabric/LegacyFabricVersions.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/fabriclike/legacyfabric/LegacyFabricVersions.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/fabriclike/models/FabricLikeLoader.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/fabriclike/models/FabricLikeGame.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/fabriclike/models/FabricLikeLoader.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/fabriclike/models/FabricLikeVersionsJson.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/fabriclike/quilt/QuiltAPIVersions.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/modlike/ModVersions.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/fabriclike/quilt/QuiltVersion.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/fabriclike/quilt/QuiltVersions.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/fabriclike/quilt/QuiltVersions.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/fabriclike/models/FabricLikeLoader.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/forgelike/ForgeBuildVersion.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/string/_CompareString.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/forgelike/ForgeLikeVersion.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/forgelike/ForgeBuildVersion.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/forgelike/forge/ForgeVersion.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/forgelike/ForgeBuildVersion.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/forgelike/forge/ForgeVersionToken.kt: com.movtery.zalithlauncher.game.addons.modloader.forgelike.forge.ForgeVersionToken.ForgeFile
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/forgelike/forge/ForgeVersions.kt: com.movtery.zalithlauncher.game.addons.modloader.ResponseTooShortException
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/forgelike/neoforge/NeoForgeVersion.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/forgelike/ForgeBuildVersion.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/forgelike/neoforge/NeoForgeVersions.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/forgelike/neoforge/models/NeoForgedMaven.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/forgelike/neoforge/models/BMCLAPIMaven.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/forgelike/neoforge/models/NeoForgeMergeableMaven.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/forgelike/neoforge/NeoForgeVersion.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/forgelike/neoforge/models/NeoForgedMaven.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/modlike/ModVersion.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/modrinth/models/ModrinthVersion.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/modlike/ModVersions.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/modrinth/models/ModrinthVersion.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/optifine/OptiFineVersionToken.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/optifine/OptiFineVersions.kt: com.movtery.zalithlauncher.game.addons.modloader.ResponseTooShortException
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/control/ControlData.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/control/ControlManager.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/control/StyleCabinet.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/DownloadCompatibility.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/installed/Version.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/_Download.Dependency.Tasks.kt: java.util.concurrent.ConcurrentHashMap
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/_Download.Single.Tasks.kt: io.ktor.client.plugins.HttpRequestTimeoutException
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/favorites/FavoriteProject.kt: android.os.Parcelable
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/favorites/FavoriteProjectsRepository.kt: io.ktor.client.plugins.ClientRequestException
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/favorites/_MMKV.kt: com.tencent.mmkv.MMKV
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/AbstractPlatformSearcher.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/Platform.kt: android.os.Parcelable
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/PlatformDependencyType.kt: kotlinx.serialization.KSerializer
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/PlatformProject.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/Platform.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/PlatformReleaseType.kt: kotlinx.serialization.KSerializer
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/PlatformSearchData.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/Platform.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/PlatformSearchFilter.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/PlatformSortField.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/PlatformSearchResult.kt: com.movtery.zalithlauncher.utils.string.LevCalculator
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/PlatformSortField.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/PlatformVersion.kt: java.time.Instant
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/_PlatformFilterEnums.kt: android.os.Parcelable
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/_PlatformPages.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/download/addon/elements/AddonPage.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/_PlatformSearch.kt: android.util.Log
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/curseforge/CurseForgeAPI.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/curseforge/CurseForgeSearchRequest.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/curseforge/CurseForgeSearchRequest.kt: io.ktor.http.Parameters
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/curseforge/CurseForgeSearchResult.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/curseforge/CurseForgeSearcher.kt: io.ktor.http.
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/curseforge/models/CurseForgeCategoriesData.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/curseforge/models/CurseForgeClassID.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/curseforge/models/CurseForgeData.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/curseforge/models/CurseForgeData.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/curseforge/models/CurseForgeFile.kt: com.movtery.zalithlauncher.game.download.addon.platform.curseforge.models.CurseForgeFile.Hash
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/curseforge/models/CurseForgeFileIndex.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/curseforge/models/CurseForgeFingerprintsMatches.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/curseforge/models/CurseForgePagination.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/curseforge/models/CurseForgeProject.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/curseforge/models/CurseForgeVersion.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/curseforge/models/CurseForgeVersions.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/curseforge/models/_CurseForgeCategories.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/_PlatformFilterEnums.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/curseforge/models/_CurseForgeModLoader.kt: kotlinx.parcelize.Parcelize
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/mcim/MCIMMirror.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/LauncherSettings.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/modrinth/ModrinthAPI.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/modrinth/ModrinthSearchRequest.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/modrinth/ModrinthSearchRequest.kt: io.ktor.http.Parameters
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/modrinth/ModrinthSearchResult.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/modrinth/ModrinthSearcher.kt: io.ktor.client.plugins.ClientRequestException
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/modrinth/models/ModrinthFeatures.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/modrinth/models/_Facets.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/modrinth/models/ModrinthFile.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/modrinth/models/ModrinthProjectType.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/modrinth/models/ModrinthSide.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/modrinth/models/ModrinthSingleProject.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/modrinth/models/ModrinthVersion.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/modrinth/models/MonetizationStatus.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/modrinth/models/_Facets.kt: kotlinx.serialization.json.Json
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/modrinth/models/_ModrinthCategories.kt: kotlinx.parcelize.Parcelize
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/quick/QuickDownloadInFlight.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/quick/QuickDownloadPlanner.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/quick/QuickDownloadPlanner.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/quick/QuickDownloadRequest.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/curseforge/models/CurseForgeProject.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/quick/QuickDownloadTask.kt: org.apache.commons.io.FileUtils
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/utils/_AddonProjectInfo.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/engine/BatchDownloader.kt: java.io.IOException
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/engine/DownloadEngine.kt: java.util.concurrent.atomic.AtomicLong
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/engine/DownloadRequest.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/engine/DownloadStats.kt: java.util.concurrent.atomic.AtomicInteger
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/engine/Fetcher.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/engine/FileDownloader.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/engine/DownloadRequest.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/engine/FileSink.kt: java.io.Closeable
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/engine/SlowSourceMonitor.kt: java.io.IOException
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/game/GameDownloadInfo.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/addons/modloader/modlike/ModVersion.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/game/GameInstaller.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/game/GameJsonMerger.kt: com.google.gson.JsonArray
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/game/GameLibDownloader.kt: com.movtery.zalithlauncher.game.versioninfo.models.GameManifest
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/game/_DownloadUtils.Game.kt: com.google.gson.JsonObject
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/game/fabric/Completer.FabricLike.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/game/fabric/Download.FabricLike.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/game/forge/Analyse.ForgeLike.kt: com.google.gson.JsonObject
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/game/forge/Download.ForgeLike.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/game/forge/Install.ForgeLike.kt: com.google.gson.JsonObject
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/game/forge/_ForgeLikeUtils.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/game/models/ForgeLikeInstallProcessor.kt: com.google.gson.annotations.SerializedName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/game/models/LaunchFor.kt: com.google.gson.annotations.SerializedName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/game/models/LibraryComponents.kt: com.google.gson.annotations.SerializedName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/game/models/_LaunchFor.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/game/models/LaunchFor.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/game/models/_LibraryComponents.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/game/models/LibraryComponents.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/game/optifine/Download.OptiFine.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/game/optifine/Install.OptiFine.kt: com.google.gson.JsonArray
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/jvm_server/GameJVMRunner.kt: android.content.Intent
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/jvm_server/JVMSocketServer.kt: java.io.IOException
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/jvm_server/JvmService.kt: android.app.Notification
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/jvm_server/ProcessLogTailer.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/jvm_server/_JvmService.kt: android.app.ActivityManager
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/modpack/install/ModDownloader.kt: io.ktor.server.plugins.NotFoundException
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/modpack/install/ModFile.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/modpack/install/ModPackInfo.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/modpack/install/ModFile.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/modpack/install/ModPackInfoTask.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/modpack/install/ModPackInstaller.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/modpack/install/ModpackImporter.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/modpack/install/_ParserModPack.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/modpack/platform/AbstractPack.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/modpack/platform/PackParser.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/modpack/platform/PackPlatform.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/addon/platform/Platform.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/modpack/platform/SimplePackParser.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/modpack/platform/curseforge/CurseForgeManifest.kt: com.google.gson.annotations.SerializedName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/modpack/platform/curseforge/CurseForgePack.kt: com.google.gson.JsonParseException
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/modpack/platform/curseforge/CurseForgePackParser.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/modpack/platform/mcbbs/MCBBSManifest.kt: com.google.gson.annotations.SerializedName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/modpack/platform/mcbbs/MCBBSPack.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/modpack/platform/mcbbs/MCBBSPackMetaParser.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/modpack/platform/modrinth/ModrinthManifest.kt: com.google.gson.annotations.SerializedName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/modpack/platform/modrinth/ModrinthPack.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/modpack/platform/modrinth/ModrinthPackParser.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/modpack/platform/modrinth/ModrinthPack.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/modpack/platform/modrinth/_ModrinthManifest.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/modpack/platform/modrinth/ModrinthManifest.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/modpack/platform/multimc/MultiMCConfiguration.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/modpack/platform/multimc/MultiMCManifest.kt: com.google.gson.annotations.SerializedName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/modpack/platform/multimc/MultiMCPack.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/modpack/platform/multimc/MultiMCPackParser.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/download/modpack/platform/multimc/MultiMCPack.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/input/AWTCharSender.kt: android.view.KeyEvent
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/input/CharacterSenderStrategy.kt: android.view.KeyEvent
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/input/LWJGLCharSender.kt: android.view.KeyEvent
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/input/mouse/MouseButtonState.kt: android.view.MotionEvent
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/input/mouse/MouseInputProcessor.kt: android.view.MotionEvent
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/input/mouse/MouseMotionMapper.kt: android.view.MotionEvent
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/keycodes/_MinecraftKeyBindingMapper.kt: com.movtery.inputmap.keycodes.Lwjgl2Keycode
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/launch/GameLaunchFlow.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/launch/GameLauncher.kt: android.app.Activity
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/launch/GameService.kt: android.app.Notification
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/launch/JvmLaunchInfo.kt: android.os.Parcelable
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/launch/JvmLauncher.kt: android.app.Activity
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/launch/LanguageHelper.kt: java.util.Locale
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/launch/LaunchArgs.kt: androidx.collection.ArrayMap
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/launch/Launcher.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/launch/LibSortFix.kt: com.movtery.zalithlauncher.game.versioninfo.models.GameManifest
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/launch/LogName.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/launch/Launcher.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/launch/MCOptions.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/launch/handler/AbstractHandler.kt: android.view.KeyEvent
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/launch/handler/GameHandler.kt: android.app.Activity
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/launch/handler/JVMHandler.kt: android.graphics.Canvas
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/multirt/Runtime.kt: com.movtery.zalithlauncher.ZLApplication.Companion.DEVICE_ARCHITECTURE
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/multirt/RuntimesManager.kt: android.system.Os
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/path/GamePath.kt: androidx.room.Entity
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/path/GamePathDao.kt: androidx.room.Dao
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/path/GamePathHome.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/path/GamePathManager.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/plugin/ApkPluginManager.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/plugin/PluginLoader.kt: android.annotation.SuppressLint
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/plugin/_PluginIconCache.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/plugin/driver/DriverPluginManager.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/plugin/ffmpeg/FFmpegPluginManager.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/plugin/natives/NativePluginManager.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/plugin/renderer/RendererPlugin.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/renderer/RendererInterface.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/plugin/renderer/RendererPluginManager.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/plugin/renderer_v2/RendererV2ConfigAdapter.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/plugin/renderer_v2/data/RendererConfig.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/plugin/renderer_v2/RendererV2Plugin.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/renderer/ConfigurableRenderer.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/plugin/renderer_v2/RendererV2PluginManager.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/plugin/renderer_v2/data/RendererConfig.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/plugin/renderer_v2/data/RendererEnvConfig.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/renderer/ConfigurableRenderer.kt: androidx.annotation.WorkerThread
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/renderer/LoadedRenderer.kt: androidx.annotation.WorkerThread
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/renderer/RendererInterface.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/renderer/config/RendererConfigResolver.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/renderer/Renderers.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/renderer/renderers/VirGLRenderer.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/renderer/SimpleFPEWrapper.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/installed/Version.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/renderer/config/RendererConfigDsl.kt: androidx.annotation.StringRes
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/renderer/config/RendererConfigResolver.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/renderer/config/RendererConfigSpec.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/renderer/config/RendererConfigSession.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/renderer/config/RendererConfigSpec.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/renderer/config/RendererConfigSpec.kt: androidx.annotation.StringRes
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/renderer/config/RendererConfigStore.kt: androidx.annotation.WorkerThread
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/renderer/renderers/FreedrenoRenderer.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/renderer/RendererInterface.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/renderer/renderers/GL4ESRenderer.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/renderer/RendererInterface.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/renderer/renderers/KopperZinkRenderer.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/renderer/RendererInterface.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/renderer/renderers/MobileGluesConfigWriter.kt: kotlinx.serialization.json.Json
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/renderer/renderers/MobileGluesRenderer.kt: com.movtery.zalithlauncher.game.renderer.config.NumberSliderRange
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/renderer/renderers/NGGL4ESRenderer.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/renderer/RendererInterface.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/renderer/renderers/PanfrostRenderer.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/renderer/RendererInterface.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/renderer/renderers/VirGLRenderer.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/sdl/DirectGamepad.kt: android.view.KeyEvent
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/sdl/SdlBridge.kt: android.app.Activity
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/sdl/SdlTextSender.kt: android.view.KeyEvent
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/support/lwjgl3ify/Lwjgl3ifyPatcher.kt: com.movtery.zalithlauncher.game.versioninfo.models.GameManifest
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/support/touch_controller/ControllerProxy.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/support/touch_controller/TouchController.kt: android.content.ClipData
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/support/touch_controller/VibrationHandler.kt: android.annotation.SuppressLint
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/text/Color.kt: kotlinx.serialization.Contextual
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/ManagedContent.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/download/BaseMinecraftDownloader.kt: com.movtery.zalithlauncher.game.versioninfo.models.AssetIndexJson
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/download/DownloadTask.kt: org.apache.commons.io.FileUtils
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/download/Minecraft.DownloadUtils.kt: com.movtery.zalithlauncher.game.versioninfo.models.GameManifest
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/download/MinecraftDownloader.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/download/TaskBatch.kt: System.currentTimeMillis
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/download/_LibraryReplacement.kt: com.movtery.zalithlauncher.game.versioninfo.models.GameManifest
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/export/AbstractExporter.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/export/ExportInfo.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/export/PackExporter.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/export/data/FileSelectionData.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/export/platform/CurseForgePackExporter.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/export/platform/MCBBSPackExporter.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/export/platform/ModrinthPackExporter.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/installed/CurrentGameInfo.kt: androidx.annotation.Keep
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/installed/UniqueLibraries.kt: com.movtery.zalithlauncher.game.versioninfo.models.GameManifest
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/installed/Version.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/installed/VersionComparator.kt: org.jackhuang.hmcl.util.versioning.GameVersionNumber
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/installed/VersionConfig.kt: android.os.Parcel
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/installed/VersionFolders.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/installed/VersionInfo.kt: android.os.Parcelable
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/installed/VersionInfoParser.kt: com.movtery.zalithlauncher.game.versioninfo.models.GameManifest
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/installed/VersionType.kt: com.movtery.zalithlauncher.game.version.installed.VersionType.MODLOADERS
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/installed/VersionViewModelStores.kt: android.os.Handler
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/installed/VersionsManager.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/installed/cleanup/CleanFailedException.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/installed/cleanup/GameAssetCleaner.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/installed/utils/VersionCompare.kt: org.jackhuang.hmcl.util.versioning.GameVersionNumber
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/installed/utils/VersionInfoUtils.kt: com.google.gson.JsonArray
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/mod/AllModReader.kt: android.util.Log
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/mod/InstalledMod.kt: android.os.Parcelable
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/mod/InstalledModMatcher.kt: com.tencent.mmkv.MMKV
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/mod/LocalMod.kt: kotlinx.io.IOException
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/mod/ModFile.kt: android.os.Parcelable
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/mod/ModFingerprints.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/mod/ModMetadataReader.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/mod/ModProject.kt: android.os.Parcelable
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/mod/RemoteMod.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/mod/_MMKV.kt: com.tencent.mmkv.MMKV
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/mod/meta/FabricModMetadata.kt: com.google.gson.JsonDeserializationContext
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/mod/meta/ForgeNewModMetadata.kt: com.google.gson.annotations.SerializedName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/mod/meta/ForgeOldModMetadata.kt: com.google.gson.annotations.SerializedName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/mod/meta/ForgeOldModMetadataList.kt: com.google.gson.annotations.SerializedName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/mod/meta/LiteModMetadata.kt: com.google.gson.annotations.SerializedName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/mod/meta/PackMcMeta.kt: com.google.gson.JsonDeserializationContext
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/mod/meta/QuiltModMetadata.kt: com.google.gson.JsonObject
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/mod/reader/FabricModMetadataReader.kt: com.google.gson.JsonParseException
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/mod/reader/ForgeNewModMetadataReader.kt: com.moandjiezana.toml.Toml
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/mod/reader/ForgeOldModMetadataReader.kt: com.google.gson.JsonParseException
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/mod/reader/LiteModMetadataReader.kt: com.movtery.zalithlauncher.utils.file.UnpackZipException
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/mod/reader/OptiFineModReader.kt: com.movtery.zalithlauncher.utils.file.UnpackZipException
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/mod/reader/PackMcMetadataReader.kt: com.movtery.zalithlauncher.utils.file.UnpackZipException
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/mod/reader/QuiltModMetadataReader.kt: com.google.gson.JsonObject
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/mod/reader/_Icon.Utils.kt: org.apache.commons.compress.archivers.zip.ZipFile
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/mod/reader/_Utils.kt: org.apache.commons.compress.archivers.zip.ZipFile
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/mod/update/ModData.kt: org.jackhuang.hmcl.addon.AddonProjectInfo
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/mod/update/ModManifest.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/mod/update/ModData.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/mod/update/ModUpdater.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/mod/update/ModVersionUpdater.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/multiplayer/AllServers.kt: com.github.steveice10.opennbt.NBTIO
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/multiplayer/LegacyServerPinger.kt: io.ktor.network.selector.SelectorManager
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/multiplayer/ServerAddressResolver.kt: java.io.IOException
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/multiplayer/ServerData.kt: com.github.steveice10.opennbt.tag.builtin.ByteTag
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/multiplayer/ServerPinger.kt: io.ktor.network.selector.SelectorManager
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/multiplayer/ServerRedirect.kt: org.minidns.hla.DnssecResolverApi
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/multiplayer/StatusResponse.kt: androidx.core.graphics.toColorInt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/multiplayer/VarInt.kt: io.ktor.utils.io.ByteReadChannel
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/multiplayer/description/ComponentDescription.kt: kotlinx.serialization.Serializable
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/multiplayer/description/StringDescription.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/string/StringUtils.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/resource_pack/ResourcePackInfo.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/resource_pack/ResourcePackUtils.kt: org.apache.commons.io.FileUtils
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/saves/SaveData.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/saves/SaveUtils.kt: com.github.steveice10.opennbt.NBTIO
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/saves/_Install.Saves.kt: com.movtery.zalithlauncher.utils.file.UnpackZipException
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/versioninfo/MinecraftVersion.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/versioninfo/models/VersionManifest.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/versioninfo/MinecraftVersions.kt: com.google.gson.reflect.TypeToken
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/versioninfo/_MinecraftVersionCatalog.kt: org.jackhuang.hmcl.util.versioning.GameVersionNumber
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/versioninfo/models/OperatingSystem.kt: com.google.gson.annotations.SerializedName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/versioninfo/models/VersionManifest.kt: com.google.gson.annotations.SerializedName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/versioninfo/models/_VersionManifest.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/versioninfo/models/VersionManifest.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/keepalive/TaskKeepAlive.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/keepalive/TaskKeepAliveService.kt: android.app.Notification
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/legal/AvailableAgreement.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/library/LibraryInfo.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/library/License.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/library/License.kt: R.raw
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/library/_Libraries.kt: R.raw
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/note_weaver/NoteWeaverConfig.kt: com.movtery.noteweaver.NoteWeaverPlaybackMode
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/note_weaver/ui/NbsTime.kt: com.movtery.noteweaver.format.NbsSong
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/note_weaver/ui/NoteWeaverEffects.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/_Scroll.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/note_weaver/ui/NoteWeaverFallStage.kt: android.content.res.Resources
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/note_weaver/ui/NoteWeaverPanel.kt: androidx.activity.compose.BackHandler
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/note_weaver/ui/NoteWeaverSongInfo.kt: androidx.lifecycle.compose.collectAsStateWithLifecycle
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/note_weaver/ui/NoteWeaverText.kt: com.movtery.noteweaver.format.NbsSong
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/note_weaver/ui/VerticalSlider.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/elements/CommonElements.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/notification/NoticeProgress.kt: android.os.Parcelable
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/notification/NotificationChannelData.kt: android.app.NotificationManager.IMPORTANCE_LOW
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/notification/NotificationManager.kt: android.Manifest
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/path/LibPath.kt: com.movtery.zalithlauncher.path.PathManager.Companion.DIR_COMPONENTS
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/path/PathManager.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/path/UrlManager.kt: com.movtery.zalithlauncher.BuildConfig
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/ControlSettings.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/control/mouse/CursorHotspot.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/GameSettings.kt: com.movtery.zalithlauncher.BuildKeys
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/GameUiSettings.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/SettingsRegistry.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/LauncherSettings.kt: android.os.Build
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/MiscSettings.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/path/GamePathManager.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/RendererSettings.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/installed/VersionConfig.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/SettingsInitializer.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/SettingsRegistry.kt: android.os.Parcelable
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/_MMKV.kt: com.movtery.zalithlauncher.BuildKeys
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/enums/AppLanguage.kt: androidx.annotation.StringRes
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/enums/DarkMode.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/LauncherSettings.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/enums/GestureActionType.kt: com.movtery.inputmap.keycodes.LwjglGlfwKeycode
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/unit/AbstractSettingUnit.kt: androidx.lifecycle.compose.collectAsStateWithLifecycle
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/unit/BooleanSettingUnit.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/_MMKV.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/unit/EnumSettingUnit.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/_MMKV.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/unit/FloatSettingUnit.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/_MMKV.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/unit/IntSettingUnit.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/_MMKV.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/unit/LongSettingUnit.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/_MMKV.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/unit/NullableIntSettingUnit.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/_MMKV.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/unit/OffsetSettingUnit.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/_MMKV.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/unit/ParcelableSettingUnit.kt: android.os.Parcelable
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/unit/StringListSettingUnit.kt: android.os.Parcelable
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/unit/StringSettingUnit.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/_MMKV.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/unit/_DefaultRange.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/unit/IntSettingUnit.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/unit/_Numbers.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/unit/IntSettingUnit.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/sponsor/MonthlySponsors.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/sponsor/SponsorPrefs.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/_MMKV.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/terracotta/Terracotta.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/terracotta/TerracottaNodeList.kt: com.google.gson.JsonParseException
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/terracotta/TerracottaPrefs.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/_MMKV.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/terracotta/TerracottaState.kt: androidx.annotation.Keep
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/terracotta/profile/ProfileKind.kt: com.google.gson.annotations.SerializedName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/terracotta/profile/TerracottaProfile.kt: com.google.gson.annotations.SerializedName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/AndroidStringText.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/SystemLocaleString.kt: android.app.LocaleManager
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/activities/ControlEditorActivity.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/activities/ErrorActivity.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/activities/FatalErrorActivity.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/activities/MainActivity.kt: android.annotation.SuppressLint
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/activities/VMActivity.kt: android.annotation.SuppressLint
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/base/AbstractAppCompatActivity.kt: android.os.Bundle
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/base/BaseAppCompatActivity.kt: android.app.ActivityManager
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/base/BaseScreen.kt: System.nanoTime
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/base/FullScreenAppCompatActivity.kt: android.os.Build
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/base/VersionViewModelStoreScope.kt: androidx.lifecycle.HasDefaultViewModelProviderFactory
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/code_editor/SoraEditor.kt: android.graphics.Typeface
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/code_editor/TextMateRegistry.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/code_editor/scheme/SchemeIDEADark.kt: io.github.rosemoe.sora.widget.schemes.EditorColorScheme
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/code_editor/scheme/SchemeIDEALight.kt: io.github.rosemoe.sora.widget.schemes.EditorColorScheme
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/AppDialog.kt: androidx.activity.compose.LocalActivity
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/BackgroundCard.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/LauncherSettings.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/ButtonPositions.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/elements/CommonElements.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/Buttons.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/elements/CommonElements.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/CheckBoxs.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/elements/CommonElements.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/ColorPicker.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/_Scroll.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/Colors.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/LauncherSettings.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/Dialogs.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/_Scroll.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/ExpandableCard.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/animation/AnimationUtils.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/InputFields.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/elements/CommonElements.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/Layouts.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/LauncherSettings.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/LocalImage.kt: coil3.annotation.ExperimentalCoilApi
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/Menu.kt: java.text.DecimalFormat
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/Radio.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/theme/Palette.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/Sliders.kt: androidx.annotation.IntRange
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/TaskLogCard.kt: androidx.lifecycle.compose.collectAsStateWithLifecycle
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/Texts.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/string/StringUtils.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/VideoPlayer.kt: android.net.Uri
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/_Animated.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/animation/SwapTimeline.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/_Markdown.kt: com.halilibo.richtext.commonmark.Markdown
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/_Notification.kt: android.Manifest
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/_PetLib.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/_Scroll.kt: android.view.ViewConfiguration
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/_SimpleRail.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/elements/CommonElements.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/_Warning.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/LauncherSettings.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/control/Hotbar.kt: androidx.lifecycle.compose.collectAsStateWithLifecycle
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/control/Keyboard.kt: com.movtery.inputmap.keycodes.ControlEventKeycode
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/control/event/Events.kt: com.movtery.inputmap.keycodes.ControlEventKeycode
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/control/event/KeyEventHandler.kt: java.util.concurrent.ConcurrentHashMap
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/control/gamepad/GamepadEvents.kt: android.view.InputDevice
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/control/gamepad/GamepadMap.kt: com.movtery.inputmap.keycodes.ControlEventKeyName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/control/gamepad/GamepadMapping.kt: android.os.Parcelable
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/control/gamepad/GamepadMappingList.kt: android.os.Parcelable
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/control/gamepad/GamepadPrefs.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/_MMKV.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/control/gamepad/GamepadRemap.kt: android.view.KeyEvent
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/control/gamepad/GamepadRemapper.kt: android.os.Parcelable
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/control/gamepad/GamepadRemapperUI.kt: android.view.KeyEvent
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/control/gamepad/Joystick.kt: com.movtery.zalithlauncher.viewmodel.GamepadViewModel.Event
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/control/gamepad/_MMKV.kt: com.tencent.mmkv.MMKV
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/control/gamepad/_SupportedAxis.kt: android.view.MotionEvent
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/control/gyroscope/GyroscopeReader.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/control/input/InputMagnifier.kt: android.graphics.Rect
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/control/input/LegacyTextInput.kt: android.os.Bundle
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/control/input/TextInput.kt: android.text.InputType
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/control/mouse/AndroidMouseInputAdapter.kt: android.view.InputDevice
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/control/mouse/CursorHotspot.kt: android.os.Parcelable
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/control/mouse/HotspotEditor.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/bridge/ZLBridgeStates.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/control/mouse/MouseCaptureController.kt: android.hardware.input.InputManager
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/control/mouse/MouseLayout.kt: androidx.lifecycle.compose.collectAsStateWithLifecycle
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/control/mouse/SwitchableMouseLayout.kt: androidx.lifecycle.compose.collectAsStateWithLifecycle
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/control/mouse/TouchInput.kt: android.view.InputDevice
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/guide/AppGuides.kt: com.movtery.zalithlauncher.BuildKeys
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/guide/GuideProgress.kt: com.movtery.zalithlauncher.BuildKeys
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/guide/overlays/MainVersionGuide.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/elements/VersionsManageElements.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/BackStackNavKey.kt: androidx.navigation3.runtime.NavBackStack
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/NavStateHost.kt: androidx.navigation3.runtime.NavBackStack
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/NestedNavKey.kt: com.movtery.zalithlauncher.ui.screens.splash.SplashOperation
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/NormalNavKey.kt: kotlinx.serialization.Contextual
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/TitledNavKey.kt: androidx.navigation3.runtime.NavBackStack
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/_Navigation.kt: androidx.navigation3.runtime.NavBackStack
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/AccountManageScreen.kt: androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/DownloadScreen.kt: androidx.navigation3.runtime.NavBackStack
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/FileSelectorScreen.kt: androidx.navigation3.runtime.NavBackStack
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/LauncherScreen.kt: androidx.constraintlayout.compose.ConstraintLayout
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/LicenseScreen.kt: io.github.rosemoe.sora.text.Content
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/LogViewScreen.kt: androidx.navigation3.runtime.NavBackStack
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/MultiplayerScreen.kt: LocalContext
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/SettingsScreen.kt: androidx.navigation3.runtime.entryProvider
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/VersionExportScreen.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/VersionSettingsScreen.kt: androidx.navigation3.runtime.NavBackStack
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/VersionsManageScreen.kt: android.os.Environment
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/WebViewScreen.kt: android.annotation.SuppressLint
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/account/AccountList.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/elements/AccountElements.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/account/CapePermissions.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/wardrobe/cape/_Capes.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/account/StaticPetModelView.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/account/WardrobeCabinetBar.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/LauncherSettings.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/account/WardrobeCapeContent.kt: LocalContext
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/account/WardrobeContent.kt: androidx.lifecycle.compose.collectAsStateWithLifecycle
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/account/WardrobePermissions.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/account/AccountUtils.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/account/WardrobeSkinContent.kt: androidx.activity.compose.rememberLauncherForActivityResult
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/account/WardrobeSkinEditorDialog.kt: android.net.Uri
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/account/WardrobeSkinState.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/account/WardrobeThumbnailCache.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/account/WardrobeThumbnailRenderer.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/account/WardrobeThumbnailSpec.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/account/WardrobeUiState.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/addoninfo/AddonInfoScreen.kt: androidx.lifecycle.viewmodel.navigation3.rememberViewModelStoreNavEntryDecorator
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/download/DownloadFavoritesScreen.kt: androidx.lifecycle.viewmodel.navigation3.rememberViewModelStoreNavEntryDecorator
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/download/DownloadGameScreen.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/download/DownloadModPackScreen.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/download/DownloadModScreen.kt: androidx.lifecycle.viewmodel.compose.viewModel
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/download/DownloadModViewModel.kt: androidx.lifecycle.ViewModel
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/download/DownloadResourcePackScreen.kt: androidx.lifecycle.viewmodel.navigation3.rememberViewModelStoreNavEntryDecorator
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/download/DownloadSavesScreen.kt: androidx.lifecycle.viewmodel.navigation3.rememberViewModelStoreNavEntryDecorator
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/download/DownloadShadersScreen.kt: androidx.lifecycle.viewmodel.navigation3.rememberViewModelStoreNavEntryDecorator
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/download/addon/download/DownloadAddonScreen.kt: androidx.lifecycle.ViewModel
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/download/addon/elements/AddonCommonElements.kt: androidx.lifecycle.compose.collectAsStateWithLifecycle
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/download/addon/elements/AddonPage.kt: org.jackhuang.hmcl.addon.AddonProjectInfo
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/download/addon/elements/DownloadAddonElements.kt: androidx.lifecycle.compose.collectAsStateWithLifecycle
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/download/addon/elements/_Download.Quick.kt: androidx.lifecycle.compose.collectAsStateWithLifecycle
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/download/addon/elements/_Download.Single.kt: androidx.annotation.StringRes
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/download/addon/elements/_Search.Filter.kt: org.jackhuang.hmcl.addon.AddonProjectInfo
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/download/addon/elements/_Search.Result.kt: org.jackhuang.hmcl.addon.AddonProjectInfo
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/download/addon/favorites/FavoriteProjectLayout.kt: LocalContext
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/download/addon/favorites/FavoritesScreen.kt: androidx.lifecycle.ViewModel
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/download/addon/search/SearchAddonScreen.kt: androidx.lifecycle.ViewModel
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/download/addon/search/SearchIdScreen.kt: androidx.lifecycle.ViewModel
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/download/addon/search/SearchModPackScreen.kt: androidx.activity.compose.rememberLauncherForActivityResult
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/download/addon/search/SearchModScreen.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/mod/InstalledMod.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/download/addon/search/SearchResourcePackScreen.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/NormalNavKey.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/download/addon/search/SearchSavesScreen.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/NormalNavKey.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/download/addon/search/SearchShadersScreen.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/NormalNavKey.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/download/game/DownloadGameElements.kt: LocalContext
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/download/game/DownloadGameModLoaderLists.kt: androidx.lifecycle.ViewModel
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/download/game/DownloadGameWithAddonScreen.kt: androidx.lifecycle.ViewModel
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/download/game/SelectGameVersionScreen.kt: androidx.lifecycle.ViewModel
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/elements/AccountElements.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/elements/BackgroundGlass.kt: android.graphics.Matrix
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/elements/CommonElements.kt: android.net.Uri
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/elements/FilesElements.kt: com.movtery.zalithlauncher.utils.file.InvalidFilenameException
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/elements/LauncherElements.kt: android.app.Activity
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/elements/MicrophoneCheckElements.kt: android.Manifest
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/elements/TaskFlow.kt: androidx.annotation.DrawableRes
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/elements/VersionsManageElements.kt: androidx.annotation.DrawableRes
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/home/HomeCards.kt: com.movtery.zalithlauncher.BuildConfig
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/home/HomeGrid.kt: androidx.lifecycle.Lifecycle
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/home/HomeGridPersistence.kt: com.google.gson.Gson
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/home/server/ServerCardContent.kt: android.widget.Toast
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/home/server/ServerCardManager.kt: com.google.gson.Gson
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/home/server/ServerCardModels.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/home/version/VersionCardModels.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/home/version/VersionCardContent.kt: androidx.lifecycle.compose.collectAsStateWithLifecycle
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/home/version/VersionCardManager.kt: com.google.gson.Gson
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/home/version/VersionCardModels.kt: com.google.gson.annotations.SerializedName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/settings/AboutInfoScreen.kt: com.movtery.zalithlauncher.BuildConfig
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/settings/ControlManageScreen.kt: androidx.lifecycle.ViewModel
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/settings/ControlSettingsScreen.kt: androidx.activity.compose.rememberLauncherForActivityResult
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/settings/GameSettingsScreen.kt: LocalContext
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/settings/GamepadSettingsScreen.kt: androidx.lifecycle.viewmodel.compose.viewModel
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/settings/JavaManageScreen.kt: android.app.Activity
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/settings/LauncherSettingsScreen.kt: android.os.Build
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/settings/RendererConfigDialog.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/settings/RendererSettingsScreen.kt: LocalContext
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/settings/layouts/Enum.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/elements/CommonElements.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/settings/layouts/List.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/unit/StringListSettingUnit.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/settings/layouts/Slider.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/elements/CommonElements.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/settings/layouts/Switch.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/Layouts.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/settings/layouts/TextInput.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/InputFields.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/settings/layouts/_SettingsCard.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/Layouts.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/versions/ModifyVersionScreen.kt: androidx.lifecycle.ViewModel
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/versions/ModsManagerScreen.kt: android.widget.Toast
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/versions/ResourcePackManageScreen.kt: androidx.lifecycle.ViewModel
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/versions/SavesManagerScreen.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/versions/ScreenshotsManagerScreen.kt: android.content.ContentResolver
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/versions/ServerListScreen.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/versions/ShadersManagerScreen.kt: androidx.lifecycle.ViewModel
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/versions/VersionConfigScreen.kt: android.os.Build
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/versions/VersionOverViewScreen.kt: androidx.lifecycle.compose.collectAsStateWithLifecycle
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/versions/elements/CommonElements.kt: coil3.compose.AsyncImage
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/versions/elements/ModsScreenElements.kt: androidx.lifecycle.compose.collectAsStateWithLifecycle
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/versions/elements/ResourcePackScreenElements.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/resource_pack/ResourcePackInfo.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/versions/elements/SavesScreenElements.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/saves/SaveData.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/versions/elements/ShadersScreenElements.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/versions/elements/StatefulVersionConfig.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/versions/export/ExportInfoScreen.kt: LocalContext
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/versions/export/ExportSelectFilesScreen.kt: androidx.lifecycle.compose.collectAsStateWithLifecycle
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/versions/export/ExportTypeSelectScreen.kt: com.movtery.zalithlauncher.BuildKeys
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/versions/export/VisibleNode.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/export/data/FileSelectionData.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/versions/layouts/VersionChunkBackground.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/BackgroundCard.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/versions/layouts/VersionSettingsLayout.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/version/installed/Version.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/versions/manager/ContentManager.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/game/GameScreen.kt: androidx.lifecycle.ViewModel
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/game/JVMScreen.kt: androidx.constraintlayout.compose.ConstraintLayout
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/game/elements/ForceCloseDialog.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/Dialogs.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/game/elements/GameBall.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/elements/CommonElements.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/game/elements/GameMenuSubscreen.kt: android.widget.Toast
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/game/elements/GamepadModePromptDialog.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/AppDialog.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/game/elements/LogBox.kt: com.movtery.zalithlauncher.bridge.LoggerBridge
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/game/elements/LogState.kt: com.movtery.zalithlauncher.ui.screens.game.elements.LogState.CLOSE
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/game/elements/OpenFolder.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/game/elements/ReplacementControlDialog.kt: androidx.lifecycle.compose.collectAsStateWithLifecycle
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/game/elements/SendKeycodeDialog.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/control/event/Events.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/game/multiplayer/GuestWaitingDialog.kt: net.burningtnt.terracotta.TerracottaAndroidAPI
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/game/multiplayer/MultiplayerDialog.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/_Scroll.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/game/multiplayer/TerracottaOperation.kt: android.app.Activity
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/game/multiplayer/TerracottaViewModel.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/ErrorScreen.kt: android.content.pm.ActivityInfo
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/MainScreen.kt: androidx.activity.compose.LocalOnBackPressedDispatcherOwner
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/ControlEditor.kt: androidx.lifecycle.compose.collectAsStateWithLifecycle
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/ControlEditorElements.kt: sh.calvin.reorderable.ReorderableItem
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/EditorDialogs.kt: android.widget.Toast
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/EditorOperations.kt: needs LayerController/src/main/java/com/movtery/layer_controller/event/ClickEvent.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/PreviewLayout.kt: needs LayerController/src/main/java/com/movtery/layer_controller/Layout.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/_Layout.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/content/elements/CommonElements.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/edit_joystick/EditStyleDialog.kt: needs LayerController/src/main/java/com/movtery/layer_controller/layout/JoystickWidget.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/edit_joystick/JoystickStyleListDialog.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/_Scroll.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/edit_joystick/JoystickStylePreview.kt: needs LayerController/src/main/java/com/movtery/layer_controller/observable/ObservableJoystickStyle.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/edit_layer/EditControlLayerDialog.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/_Scroll.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/edit_layer/EditSwitchLayersVisibilityDialog.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/_Scroll.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/edit_style/EditStyleDialog.kt: androidx.constraintlayout.compose.ChainStyle
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/edit_style/StyleListDialog.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/_Scroll.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/edit_translatable/EditTranslatableText.kt: needs LayerController/src/main/java/com/movtery/layer_controller/observable/ObservableLocalizedString.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/edit_widget/BasicInfoEdit.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/ControlEditorElements.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/edit_widget/ClickEventEdit.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/_Scroll.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/edit_widget/CloneWidgetDialog.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/AppDialog.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/edit_widget/EditJoystickConfig.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/_Scroll.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/edit_widget/EditJoystickEvents.kt: needs LayerController/src/main/java/com/movtery/layer_controller/data/JoystickDirection.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/edit_widget/EditJoystickStyle.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/ControlEditorElements.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/edit_widget/EditTextStyle.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/base/BaseScreen.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/edit_widget/EditWidgetDialog.kt: androidx.navigation3.runtime.NavBackStack
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/edit_widget/EditWidgetStyle.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/ControlEditorElements.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/edit_widget/KeyEventEdit.kt: com.movtery.inputmap.keycodes.ControlEventKeyName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/edit_widget/LauncherEventsEdit.kt: com.movtery.inputmap.keycodes.ControlEventKeycode
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/edit_widget/SelectedWidgetData.kt: needs LayerController/src/main/java/com/movtery/layer_controller/observable/ObservableControlLayer.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/edit_widget/_DialogNavigation.kt: kotlinx.serialization.Serializable
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/style_cabinet/StyleCabinetDialog.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/ControlEditorElements.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/control_editor/style_cabinet/StyleConflictDialog.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/AppDialog.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/crashlogs/LogShareMenu.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/AppDialog.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/screens/main/crashlogs/ShareLinkOperation.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/string/StringUtils.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/theme/NativeThemeUtils.kt: android.annotation.SuppressLint
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/theme/Palette.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/enums/DarkMode.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/theme/Theme.kt: android.os.Build
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/theme/components/activeMaskView.kt: android.animation.ValueAnimator
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/theme/festivals/Effects.kt: android.app.Activity
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/theme/festivals/EffectsRenderer.kt: android.graphics.Bitmap
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/theme/festivals/FestivalEffectType.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/festival/Festival.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/theme/festivals/FestivalEffectsEngine.kt: android.graphics.Color
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/theme/festivals/FestivalTapObserver.kt: android.view.MotionEvent
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/theme/festivals/TitleTexts.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/festival/Festival.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/upgrade/LauncherUpgradeDialog.kt: java.util.Locale
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/upgrade/UpgradeFilesDialog.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/device/Architecture.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/vulkan_checker/VCOperation.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/device/VulkanCapabilities.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/vulkan_checker/VulkanChecker.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/ui/components/_Scroll.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/upgrade/GithubContentApi.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/upgrade/RemoteData.kt: kotlinx.serialization.SerialName
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/upgrade/UpgradePrefs.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/setting/_MMKV.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/upgrade/_RemoteData.LangTag.kt: java.util.Locale
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/Bundles.kt: android.os.Build
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/GameResolution.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/LocalUtils.kt: android.content.ClipData
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/StorageUtils.kt: android.Manifest
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/animation/AnimationUtils.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/animation/SwapTimeline.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/animation/SwapTimeline.kt: System.nanoTime
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/device/Architecture.kt: android.os.Build
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/device/DeviceUtils.kt: android.content.pm.PackageManager
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/device/VulkanCapabilities.kt: androidx.annotation.Keep
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/device/VulkanDependency.kt: org.jackhuang.hmcl.util.versioning.GameVersionNumber
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/festival/Festival.kt: androidx.annotation.StringRes
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/festival/_Local.kt: needs ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/festival/Festival.kt
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/file/CompressZipEntryAdapter.kt: org.apache.commons.compress.archivers.zip.ZipArchiveEntry
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/file/FileUtils.kt: android.annotation.SuppressLint
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/file/FolderFileCounter.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/file/JavaZipEntryAdapter.kt: java.util.zip.ZipEntry
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/file/MurmurHash2Incremental.kt: java.io.File
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/image/ImageUtils.kt: android.graphics.Bitmap
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/json/_JsonObject.kt: com.google.gson.JsonArray
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/logging/Logger.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/math/MathUtils.kt: java.math.BigDecimal
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/microphone/MicMeter.kt: android.Manifest
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/nbt/NBTUtils.kt: com.github.steveice10.opennbt.tag.builtin.ByteTag
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/network/AndroidUsingConnectivity.kt: android.net.ConnectivityManager
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/network/NetWorkUtils.kt: android.app.Activity
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/network/NetWorks.kt: io.ktor.client.call.body
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/network/ResilientDns.kt: okhttp3.Dns
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/network/ServerAddress.kt: android.os.Parcelable
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/network/TLSSecurity.kt: android.util.Log
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/network/_ResponseException.kt: io.ktor.client.plugins.ResponseException
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/platform/MemoryUtils.kt: android.app.ActivityManager
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/string/StringUtils.kt: android.util.Base64
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/string/_CompareString.kt: org.apache.maven.artifact.versioning.ComparableVersion
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/string/_Time.kt: java.time.Instant
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/utils/video/VideoUtils.kt: android.media.MediaMetadataRetriever
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/viewmodel/AccountManageViewModel.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/viewmodel/BackgroundGlassBlur.kt: android.graphics.Bitmap
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/viewmodel/BackgroundViewModel.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/viewmodel/EditorViewModel.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/viewmodel/ErrorViewModel.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/viewmodel/EventViewModel.kt: android.net.Uri
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/viewmodel/GamepadRemapperViewModel.kt: android.view.KeyEvent
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/viewmodel/GamepadViewModel.kt: android.util.SparseBooleanArray
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/viewmodel/LaunchGameViewModel.kt: android.app.Activity
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/viewmodel/LauncherUpgradeViewModel.kt: androidx.lifecycle.ViewModel
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/viewmodel/LogShareViewModel.kt: androidx.lifecycle.ViewModel
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/viewmodel/LogsUploadViewModel.kt: androidx.lifecycle.ViewModel
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/viewmodel/ModifyVersionViewModel.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/viewmodel/ModpackImportViewModel.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/viewmodel/NoteWeaverViewModel.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/viewmodel/ScreenBackStackViewModel.kt: androidx.lifecycle.ViewModel
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/viewmodel/SponsorsViewModel.kt: androidx.lifecycle.ViewModel
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/viewmodel/VulkanCheckerViewModel.kt: androidx.annotation.Keep
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/viewmodel/WardrobeCapeViewModel.kt: io.ktor.client.plugins.ResponseException
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/viewmodel/WardrobeSkinViewModel.kt: android.content.Context
+ZalithLauncher/src/main/java/com/movtery/zalithlauncher/viewmodel/WardrobeViewModel.kt: android.content.Context

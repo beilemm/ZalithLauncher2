@@ -7,20 +7,25 @@ workflows:
       xcode: 16.4
       java: 17
     scripts:
-      - name: Unzip
+      - name: Prepare
         script: |
-          if [ -f Lumen-compose.zip ]; then
-            unzip -o Lumen-compose.zip
-            cp -R Lumen/. .
-          fi
+          # The root build file belongs to the Android project
           rm -f build.gradle.kts
+          if [ -f composeApp.zip ]; then
+            rm -rf composeApp
+            unzip -oq composeApp.zip 'composeApp/*'
+          fi
       - name: Build framework
         script: |
           #!/bin/bash
           set -eo pipefail
           curl -fsSLo gradle.zip https://services.gradle.org/distributions/gradle-8.14-bin.zip
           unzip -qo gradle.zip
-          ./gradle-8.14/bin/gradle :composeApp:linkReleaseFrameworkIosArm64 :composeApp:iosArm64AggregateResources -Dorg.gradle.jvmargs=-Xmx4g --stacktrace 2>&1 | tee build.log
+          ./gradle-8.14/bin/gradle :composeApp:linkReleaseFrameworkIosArm64 :composeApp:iosArm64AggregateResources -Dorg.gradle.jvmargs=-Xmx4g --stacktrace 2>&1 | tee build.log || {
+            echo "===== COMPILE ERRORS ====="
+            grep -E -A4 '^e:|What went wrong' build.log | head -80
+            exit 1
+          }
       - name: Make IPA
         script: |
           #!/bin/bash
@@ -39,6 +44,7 @@ workflows:
           }
           EOF
           xcrun -sdk iphoneos swiftc -parse-as-library -target arm64-apple-ios15.0 \
+            -module-name LumenHost \
             -F composeApp/build/bin/iosArm64/releaseFramework -framework Lumen -lc++ \
             App.swift -o $APP/Lumen 2>&1 | tee -a build.log
           RES=$(find composeApp/build -type d -name composeResources -path '*aggregated*iosArm64*' | head -1)
@@ -59,25 +65,27 @@ workflows:
           unzip -qo jre25.zip -d $APP/jre
           for t in $APP/jre/*.tar.xz; do [ -f "$t" ] && tar -xJf "$t" -C $APP/jre && rm "$t"; done
 
-          # LWJGL + renderer (runs only when AMETHYST_IPA_URL is set)
-          if [ -n "$AMETHYST_IPA_URL" ]; then
-            curl -fL -o am.ipa "$AMETHYST_IPA_URL"
-            unzip -qo am.ipa -d am
-            SRC=$(find am/Payload -maxdepth 1 -name '*.app' | head -1)
-            for d in java_runtimes Frameworks libs libs_caciocavallo libs_caciocavallo17; do
-              if [ -d "$SRC/$d" ]; then cp -R "$SRC/$d" $APP/; fi
-            done
-            ls "$SRC" | tee -a build.log
+          # LWJGL, renderers and authlib-injector. Only libraries are copied:
+          # the Amethyst executable and its launcher are not included.
+          if [ -z "$AMETHYST_IPA_URL" ]; then
+            AMETHYST_IPA_URL=$(curl -fsSL https://api.github.com/repos/AngelAuraMC/Amethyst-iOS/releases \
+              | python3 -c 'import json,sys; print(next((a["browser_download_url"] for r in json.load(sys.stdin) for a in r["assets"] if a["name"].endswith((".ipa",".tipa"))), ""))')
           fi
-          find $APP -name '*lwjgl*' -o -name libjli.dylib | tee -a build.log
+          if [ -z "$AMETHYST_IPA_URL" ]; then
+            echo "No Amethyst IPA found in releases. Set AMETHYST_IPA_URL in Codemagic."; exit 1
+          fi
+          curl -fL -o am.ipa "$AMETHYST_IPA_URL"
+          unzip -qo am.ipa -d am
+          SRC=$(find am/Payload -maxdepth 1 -name '*.app' | head -1)
+          (cd "$SRC" && find . -name '*.jar' -o -name '*.dylib' -o -name '*.framework') | tee -a build.log
+          mkdir -p $APP/lwjgl
+          cp -R "$SRC/Frameworks" $APP/
+          find "$SRC" -name '*lwjgl*.jar' -exec cp {} $APP/lwjgl/ \;
+          ls $APP/lwjgl/*.jar
+          URL=$(curl -fsSL https://authlib-injector.yushi.moe/artifact/latest.json \
+            | python3 -c 'import json,sys; print(json.load(sys.stdin)["download_url"])')
+          curl -fL -o $APP/authlib-injector.jar "$URL"
           zip -qry Lumen.ipa Payload
-      - name: Collect Amethyst bridge sources
-        script: |
-          git clone --depth 1 https://github.com/AngelAuraMC/Amethyst-iOS am-src
-          cd am-src
-          { git ls-files | grep -iE 'glfw|bridge|surfaceview|egl|license' || true; git grep -lE 'GLFW|CallbackBridge' -- '*.m' '*.c' '*.h' '*.java' || true; } | sort -u > ../bridge.txt
-          zip -q ../amethyst-bridge.zip -@ < ../bridge.txt
     artifacts:
       - Lumen.ipa
       - build.log
-      - amethyst-bridge.zip

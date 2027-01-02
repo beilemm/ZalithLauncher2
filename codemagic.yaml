@@ -57,3 +57,32 @@ workflows:
     artifacts:
       - Lumen.ipa
       - build.log
+
+  lwjgl-ios:
+    name: LWJGL for iOS
+    instance_type: mac_mini_m2
+    max_build_duration: 90
+    environment:
+      xcode: 16.4
+      java: 17
+    scripts:
+      - name: Install tools
+        script: brew install ant wget autoconf automake libtool
+      - name: Get LWJGL (iOS branch)
+        script: git clone --depth 1 -b wip/rebase_3.3.3 https://github.com/PojavLauncherTeam/lwjgl3.git
+      - name: Build
+        script: |
+          #!/bin/bash
+          set -eo pipefail
+          cd lwjgl3
+          # Let Ant download its dependencies and FreeType.
+          sed -i '' 's/^export LWJGL_BUILD_OFFLINE=1/export LWJGL_BUILD_OFFLINE=0/' ci_build_ios.bash
+          # The prebuilt shaderc artifact comes from an archived repo and has likely expired.
+          sed -i '' '/shaderc/d' ci_build_ios.bash
+          bash ci_build_ios.bash 2>&1 | tee ../lwjgl-build.log
+          ls -l bin/out
+          vtool -show-build bin/out/liblwjgl.dylib
+    artifacts:
+      - lwjgl3/bin/out/*.dylib
+      - lwjgl3/bin/RELEASE/**/*.jar
+      - lwjgl-build.log

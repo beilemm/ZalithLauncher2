@@ -1,0 +1,58 @@
+workflows:
+  lumen:
+    name: Lumen IPA
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    environment:
+      xcode: latest
+      java: 17
+    scripts:
+      - name: Unzip
+        script: |
+          if [ -f Lumen-compose.zip ]; then
+            unzip -o Lumen-compose.zip
+            cp -R Lumen/. .
+          fi
+      - name: Build framework
+        script: |
+          #!/bin/bash
+          set -eo pipefail
+          curl -sSLo gradle.zip https://services.gradle.org/distributions/gradle-8.14-bin.zip
+          unzip -qo gradle.zip
+          ./gradle-8.14/bin/gradle :composeApp:linkReleaseFrameworkIosArm64 :composeApp:iosArm64AggregateResources -Dorg.gradle.jvmargs=-Xmx4g --stacktrace 2>&1 | tee build.log
+      - name: Make IPA
+        script: |
+          #!/bin/bash
+          set -eo pipefail
+          APP=Payload/Lumen.app
+          mkdir -p $APP/compose-resources
+          cat > App.swift <<'EOF'
+          import SwiftUI
+          import Lumen
+          struct Root: UIViewControllerRepresentable {
+              func makeUIViewController(context: Context) -> UIViewController { MainKt.MainViewController() }
+              func updateUIViewController(_ c: UIViewController, context: Context) {}
+          }
+          @main struct LumenApp: App {
+              var body: some Scene { WindowGroup { Root().ignoresSafeArea() } }
+          }
+          EOF
+          xcrun -sdk iphoneos swiftc -parse-as-library -target arm64-apple-ios15.0 \
+            -F composeApp/build/bin/iosArm64/releaseFramework -framework Lumen -lc++ \
+            App.swift -o $APP/Lumen 2>&1 | tee -a build.log
+          RES=$(find composeApp/build -type d -name composeResources -path '*aggregated*iosArm64*' | head -1)
+          cp -R "$RES" $APP/compose-resources/
+          P=$APP/Info.plist
+          plutil -create xml1 $P
+          for kv in CFBundleExecutable:Lumen CFBundleIdentifier:dev.lumen.launcher CFBundleName:Lumen CFBundlePackageType:APPL CFBundleShortVersionString:1.0 CFBundleVersion:1 MinimumOSVersion:15.0; do
+            plutil -insert ${kv%%:*} -string ${kv#*:} $P
+          done
+          plutil -insert CADisableMinimumFrameDurationOnPhone -bool YES $P
+          plutil -insert UILaunchScreen -json '{}' $P
+          plutil -insert UIDeviceFamily -json '[1,2]' $P
+          plutil -insert UIRequiresFullScreen -bool YES $P
+          plutil -insert UISupportedInterfaceOrientations -json '["UIInterfaceOrientationLandscapeRight"]' $P
+          zip -qr Lumen.ipa Payload
+    artifacts:
+      - Lumen.ipa
+      - build.log

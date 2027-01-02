@@ -59,7 +59,7 @@ workflows:
           unzip -qo jre25.zip -d $APP/jre
           for t in $APP/jre/*.tar.xz; do [ -f "$t" ] && tar -xJf "$t" -C $APP/jre && rm "$t"; done
 
-          # LWJGL + renderer (chi chay khi da dan link)
+          # LWJGL + renderer (runs only when AMETHYST_IPA_URL is set)
           if [ -n "$AMETHYST_IPA_URL" ]; then
             curl -fL -o am.ipa "$AMETHYST_IPA_URL"
             unzip -qo am.ipa -d am
@@ -71,7 +71,7 @@ workflows:
           fi
           find $APP -name '*lwjgl*' -o -name libjli.dylib | tee -a build.log
           zip -qry Lumen.ipa Payload
-      - name: Lay cau noi Amethyst
+      - name: Collect Amethyst bridge sources
         script: |
           git clone --depth 1 https://github.com/AngelAuraMC/Amethyst-iOS am-src
           cd am-src

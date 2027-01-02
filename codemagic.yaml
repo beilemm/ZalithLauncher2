@@ -30,6 +30,9 @@ workflows:
         script: |
           #!/bin/bash
           set -eo pipefail
+          # Keep everything this step prints in build.log
+          exec > >(tee -a build.log) 2>&1
+          trap 'echo "FAILED at line $LINENO: $BASH_COMMAND"' ERR
           APP=Payload/Lumen.app
           mkdir -p $APP/compose-resources $APP/jre
           cat > App.swift <<'EOF'
@@ -46,7 +49,7 @@ workflows:
           xcrun -sdk iphoneos swiftc -parse-as-library -target arm64-apple-ios15.0 \
             -module-name LumenHost \
             -F composeApp/build/bin/iosArm64/releaseFramework -framework Lumen -lc++ \
-            App.swift -o $APP/Lumen 2>&1 | tee -a build.log
+            App.swift -o $APP/Lumen
           RES=$(find composeApp/build -type d -name composeResources -path '*aggregated*iosArm64*' | head -1)
           cp -R "$RES" $APP/compose-resources/
           P=$APP/Info.plist
@@ -67,6 +70,10 @@ workflows:
 
           # LWJGL, renderers and authlib-injector. Only libraries are copied:
           # the Amethyst executable and its launcher are not included.
+          # A failure here must not stop the IPA from being built
+          set +e
+          (
+          set -e
           if [ -z "$AMETHYST_IPA_URL" ]; then
             AMETHYST_IPA_URL=$(curl -fsSL https://api.github.com/repos/AngelAuraMC/Amethyst-iOS/releases \
               | python3 -c 'import json,sys; print(next((a["browser_download_url"] for r in json.load(sys.stdin) for a in r["assets"] if a["name"].endswith((".ipa",".tipa"))), ""))')
@@ -77,7 +84,7 @@ workflows:
           curl -fL -o am.ipa "$AMETHYST_IPA_URL"
           unzip -qo am.ipa -d am
           SRC=$(find am/Payload -maxdepth 1 -name '*.app' | head -1)
-          (cd "$SRC" && find . -name '*.jar' -o -name '*.dylib' -o -name '*.framework') | tee -a build.log
+          (cd "$SRC" && find . -name '*.jar' -o -name '*.dylib' -o -name '*.framework') 
           mkdir -p $APP/lwjgl
           cp -R "$SRC/Frameworks" $APP/
           find "$SRC" -name '*lwjgl*.jar' -exec cp {} $APP/lwjgl/ \;
@@ -85,6 +92,12 @@ workflows:
           URL=$(curl -fsSL https://authlib-injector.yushi.moe/artifact/latest.json \
             | python3 -c 'import json,sys; print(json.load(sys.stdin)["download_url"])')
           curl -fL -o $APP/authlib-injector.jar "$URL"
+          )
+          rc=$?
+          set -e
+          if [ $rc -ne 0 ]; then
+            echo "WARNING: game libraries are missing, the app opens but cannot launch Minecraft"
+          fi
           zip -qry Lumen.ipa Payload
     artifacts:
       - Lumen.ipa

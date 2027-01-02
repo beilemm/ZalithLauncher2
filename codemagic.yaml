@@ -13,6 +13,7 @@ workflows:
             unzip -o Lumen-compose.zip
             cp -R Lumen/. .
           fi
+          rm -f build.gradle.kts
       - name: Build framework
         script: |
           #!/bin/bash

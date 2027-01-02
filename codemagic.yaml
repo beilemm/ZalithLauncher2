@@ -6,8 +6,6 @@ workflows:
     environment:
       xcode: 16.4
       java: 17
-      vars:
-        AMETHYST_IPA_URL: ""   # dan link tai truc tiep file IPA vao day
     scripts:
       - name: Unzip
         script: |

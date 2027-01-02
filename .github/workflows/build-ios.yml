@@ -1,0 +1,73 @@
+name: build
+on:
+  push:
+    paths: ['Lumen-compose.zip', 'composeApp/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip
+        run: |
+          if [ -f Lumen-compose.zip ]; then
+            unzip -o Lumen-compose.zip
+            cp -R Lumen/. .
+            rm -rf Lumen Lumen-compose.zip
+            git config user.name github-actions
+            git config user.email github-actions@github.com
+            git add -A
+            git commit -m "Unzip Lumen"
+            git push
+          fi
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.14'
+      - name: Build framework
+        shell: bash
+        run: gradle :composeApp:linkReleaseFrameworkIosArm64 :composeApp:iosArm64AggregateResources -Dorg.gradle.jvmargs=-Xmx4g --stacktrace 2>&1 | tee build.log
+      - name: Make IPA
+        shell: bash
+        run: |
+          APP=Payload/Lumen.app
+          mkdir -p $APP/compose-resources
+          cat > App.swift <<'EOF'
+          import SwiftUI
+          import Lumen
+          struct Root: UIViewControllerRepresentable {
+              func makeUIViewController(context: Context) -> UIViewController { MainKt.MainViewController() }
+              func updateUIViewController(_ c: UIViewController, context: Context) {}
+          }
+          @main struct LumenApp: App {
+              var body: some Scene { WindowGroup { Root().ignoresSafeArea() } }
+          }
+          EOF
+          xcrun -sdk iphoneos swiftc -parse-as-library -target arm64-apple-ios15.0 \
+            -F composeApp/build/bin/iosArm64/releaseFramework -framework Lumen -lc++ \
+            App.swift -o $APP/Lumen 2>&1 | tee -a build.log
+          RES=$(find composeApp/build -type d -name composeResources -path '*aggregated*iosArm64*' | head -1)
+          cp -R "$RES" $APP/compose-resources/
+          P=$APP/Info.plist
+          plutil -create xml1 $P
+          for kv in CFBundleExecutable:Lumen CFBundleIdentifier:dev.lumen.launcher CFBundleName:Lumen CFBundlePackageType:APPL CFBundleShortVersionString:1.0 CFBundleVersion:1 MinimumOSVersion:15.0; do
+            plutil -insert ${kv%%:*} -string ${kv#*:} $P
+          done
+          plutil -insert CADisableMinimumFrameDurationOnPhone -bool YES $P
+          plutil -insert UILaunchScreen -json '{}' $P
+          plutil -insert UIDeviceFamily -json '[1,2]' $P
+          plutil -insert UIRequiresFullScreen -bool YES $P
+          plutil -insert UISupportedInterfaceOrientations -json '["UIInterfaceOrientationLandscapeRight"]' $P
+          zip -qr Lumen.ipa Payload
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lumen
+          path: |
+            Lumen.ipa
+            build.log

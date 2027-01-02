@@ -38,7 +38,7 @@ workflows:
               var body: some Scene { WindowGroup { Root().ignoresSafeArea() } }
           }
           EOF
-          xcrun -sdk iphoneos swiftc -parse-as-library -target arm64-apple-ios15.0 \
+          xcrun -sdk iphoneos swiftc -parse-as-library -module-name LumenShell -target arm64-apple-ios15.0 \
             -F composeApp/build/bin/iosArm64/releaseFramework -framework Lumen -lc++ \
             App.swift -o $APP/Lumen 2>&1 | tee -a build.log
           RES=$(find composeApp/build -type d -name composeResources -path '*aggregated*iosArm64*' | head -1)
